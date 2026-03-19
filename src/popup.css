@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  /* Somnia Dream Signal palette */
+  --bg-base: #0a0b1e;
+  --bg-surface: #10122a;
+  --bg-elevated: #171938;
+  --bg-hover: #1e2145;
+
+  --accent-primary: #a47fd4;
+  --accent-primary-dim: #7b5ea7;
+  --accent-secondary: #4ecdc4;
+  --accent-alert: #ff6b6b;
+  --accent-success: #56cf9e;
+  --accent-warning: #f4c95d;
+
+  --text-primary: #f0ebf8;
+  --text-secondary: #b8afd0;
+  --text-muted: #6b7094;
+  --text-dim: #3d4060;
+
+  --border-subtle: rgba(164, 127, 212, 0.12);
+  --border-active: rgba(164, 127, 212, 0.35);
+
+  --glow-purple: 0 0 12px rgba(164, 127, 212, 0.25);
+  --glow-cyan: 0 0 12px rgba(78, 205, 196, 0.25);
+
+  --font-display: "Orbitron", monospace;
+  --font-mono: "DM Mono", monospace;
+  --font-ui: "Plus Jakarta Sans", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  width: 380px;
+  min-height: 560px;
+  max-height: 600px;
+  overflow: hidden;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent-primary-dim);
+  border-radius: 2px;
+}
+
+/* Pulse animation for live indicator */
+@keyframes pulse-ring {
+  0% { transform: scale(0.8); opacity: 1; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+
+@keyframes slide-in {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.animate-slide-in {
+  animation: slide-in 0.2s ease forwards;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease forwards;
+}
