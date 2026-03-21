@@ -12,7 +12,7 @@ This isn't a block explorer. It's a persistent background listener that watches 
 
 ## Download
 
-Check the [releases page](https://github.com/emmzy-xyz/reactivity-extension/releases) to download the zip page.
+Check the [releases page](https://github.com/emmzy-xyz/reactivity-extension/releases) to download the latest zip file.
 
 ## 🎮 Core Features
 
