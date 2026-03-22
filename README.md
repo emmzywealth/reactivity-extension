@@ -10,6 +10,10 @@
 
 This isn't a block explorer. It's a persistent background listener that watches the chain 24/7, decodes every event, tracks wallet activity, and alerts you the moment something happens — even when the popup is closed.
 
+## Download
+
+Check the [releases page](https://github.com/emmzy-xyz/reactivity-extension/releases) to download the latest zip file.
+
 ## 🎮 Core Features
 
 ### Live Event Stream
